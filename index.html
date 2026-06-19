@@ -3,10 +3,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Movie</title>
+    <title>Studio Ghibli</title>
     <link rel="stylesheet" href="dist/css/main.css">
 </head>
 <body>
-    <h1>Olá</h1>
+    <header class="header">
+        <header class="header__container">
+            <h1>
+                <img class="header__logo" src="./dist/images/logo.png" alt="Studio Ghibli logo">
+            </h1>
+            <ul class="header__links">
+                <li class="header__links__item">
+                    <a href="#" class="button button--dark">Entrar</a>
+                </li>
+            </ul>
+        </header>
+    </header>
+    <section class="hero">
+        <div class="hero__content">
+            <div class="hero__content__branding">
+                <img src="./dist/images/logo2.png" alt="Logo">
+            </div>
+            <br>
+            <br>
+            <h3 class="title--small">As melhores histórias em um só lugar.</h3>
+        </div>
+    </section>
+    <sections class="shows">
+        <nav class="shows__tabs">
+            <button data-tab-button="longas" class="shows__tabs__button shows__tabs__button--is-active">
+                Longa-metragem
+            </button>
+            <button data-tab-button="curtas" class="shows__tabs__button">
+                Curta-metragem
+            </button>
+            <button data-tab-button="documentarios" class="shows__tabs__button">
+                Documentários
+            </button>
+        </nav>
+        <ul data-tab-id="longas" class="shows__list shows__list--is-active">
+            <li class="shows__list__item">
+                <img src="./dist/images/longa_metragem/chihiro.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/longa_metragem/kiki.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/longa_metragem/mononoke.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/longa_metragem/castelo.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/longa_metragem/ponyo.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/longa_metragem/totoro.webp" alt="ss">
+            </li>
+        </ul>
+        <ul data-tab-id="curtas" class="shows__list">
+            <li class="shows__list__item">
+                <img src="./dist/images/curta_metragem/01.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/curta_metragem/02.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/curta_metragem/03.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/curta_metragem/04.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/curta_metragem/05.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/curta_metragem/06.webp" alt="ss">
+            </li>
+        </ul>
+        <ul data-tab-id="documentarios" class="shows__list">
+            <li class="shows__list__item">
+                <img src="./dist/images/documentarios/01.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/documentarios/02.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/documentarios/03.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/documentarios/04.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/documentarios/05.webp" alt="ss">
+            </li>
+            <li class="shows__list__item">
+                <img src="./dist/images/documentarios/06.webp" alt="ss">
+            </li>
+        </ul>
+    </sections>
+    <section class="jogos">
+        <h2 class="title--big">Jogos</h2>
+        <ul class="jogos__list">
+            <li class="jogos__list__item">
+                <img src="./dist/images/jogos/Ni-No-Kuni-Wrath-Of-The-White-Witch-Remastered-PS4.webp" alt="logo">
+                <strong class="title--small">R$64,90</strong>
+                <button class="button">Assine agora</button>
+            </li>
+            <li class="jogos__list__item">
+                <img src="./dist/images/jogos/Ni-no-Kuni-Cross-Worlds.webp" alt="logo">
+                <strong class="title--small">R$27,90</strong>
+                <button class="button">Compre aqui</button>
+            </li>
+            <li class="jogos__list__item">
+                <img src="./dist/images/jogos/Ni-no-Kuni-II-Revenant-Kingdom-PS4.webp" alt="logo">
+                <strong class="title--small">R$35,90</strong>
+                <button class="button">Compre aqui</button>
+            </li>
+        </ul>
+        <p class="text--small">
+            *Os valores podem alterar.
+        </p>
+    </section>
+    <section class="sobre">
+        <img src="./dist/images/sobre/01.jpg" alt="Animação Ghibli">
+        <div class="sobre__text_container">
+            <h2 class="title">Sobre</h2>
+            <p class="text--big">
+                O Studio Ghibli é um estúdio de animação japonês, sediado em Koganei, Tóquio. Fundado em 1985, o estúdio já produziu 24 longas de animação, sendo o primeiro O Castelo no Céu (1986) e o mais recente As Memórias de Marnie (2014).
+                <br>
+                <br>
+                O Studio Ghibli foi fundado em 1985 por Hayao Miyazaki, Isao Takahata, Toshio Suzuki e Yasuyoshi Tokuma, logo após o sucesso de Nausicaä do Vale do Vento, no ano anterior. O estúdio lançou seu primeiro filme, O Castelo no Céu, no ano seguinte. O logotipo da empresa é o Totoro, o personagem do filme Meu Amigo Totoro, lançado em 1988. Com exceção de sete produções, todos os filmes do estúdio foram dirigidos por Hayao Miyazaki e Isao Takahata. Toshio Suzuki, por sua vez, é o produtor da maioria deles. Em 2001, o Museu Ghibli, um museu dedicado as obras do estúdio, foi inaugurado.
+            </p>
+        </div>
+    </section>
+    <section class="faq">
+        <h2 class="title">Perguntas Frequentes</h2>
+        <ul class="faq__questions">
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Onde fica o Studio Ghibli?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Koganei, Tóquio, Japão.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    O que eles produzem?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Filmes de animação, curtas de animação, séries de animação e comerciais para TV.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Quem são os fundadores?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Isao Takahata, Hayao Miyazaki, Toshio Suzuki e Yasuyoshi Tokuma.
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <img class="footer__logo" src="./dist/images/logo.png" alt="logo">
+        <ul class="footer__links">
+            <li class="footer__links__item">
+                <div class="language-selector">
+                    <img src="./dist/images/icone/globe.svg" alt="globo mundo">
+                <select>
+                    <option selected>Português</option>
+                    <option>English</option>
+                </select>
+                </div>
+            </li>
+            <li class="footer__links__item">
+                <a href="#" class="text--small">Termos e condições de uso</a>
+            </li>
+            <li class="footer__links__item">
+                <a href="#" class="text--small">Site Oficial</a>
+            </li>
+        </ul>
+        <p class="text--small">
+            Produzido por Caroline Sixel.
+        </p>
+        </div>
+    </footer>
+
+
+    <script src="./src/main.js"></script>
 </body>
 </html>
